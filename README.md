@@ -1,6 +1,7 @@
 # Seasonal patterns in behavior of female mallards are not substantially different among migration strategies
 
-This repository contains the data and code used in the following publication:
+This repository contains the data and code used in the following publication: https://www.nature.com/articles/s41598-026-80938-8
+DOI: 10.1038/s41598-026-80938-8
 
 All analyses were completed using R. See manuscript for details about analyses.
 
