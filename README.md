@@ -28,9 +28,6 @@ New York State Department of Environmental Conservation, Albany, NY, USA
 Jacob N. Straub       
 SUNY Brockport, Brockport, NY, USA
 
-Nathaniel R. Huck     
-Pennsylvania Game Commission, Harrisburg, PA, USA
-
 Ted S. Barney     
 Canadian Wildlife Service, Environment and Climate Change Canada, Sackville, NB, Canada
 
